@@ -14,21 +14,16 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring;
+package io.github.mikerasch.logback.adapter.spring.rules;
 
-import ch.qos.logback.classic.Logger;
-import org.slf4j.LoggerFactory;
+import ch.qos.logback.classic.pattern.ThrowableProxyConverter;
+import ch.qos.logback.classic.spi.IThrowableProxy;
+import ch.qos.logback.core.CoreConstants;
 
-public class Main {
+public class WhitespaceThrowableProxyConverter extends ThrowableProxyConverter {
 
-  public static void main(String[] args) {
-    LogbackLoggingSystem logbackLoggingSystem = new LogbackLoggingSystem();
-    logbackLoggingSystem.loadDefaults();
-
-    Logger logger = (Logger) LoggerFactory.getLogger(Main.class);
-
-    logger.info("FOOBAR");
-    logger.warn("FOOBAR");
-    logger.error("FOOBAR");
+  @Override
+  protected String throwableProxyToString(IThrowableProxy tp) {
+    return CoreConstants.LINE_SEPARATOR + super.throwableProxyToString(tp) + CoreConstants.LINE_SEPARATOR;
   }
 }

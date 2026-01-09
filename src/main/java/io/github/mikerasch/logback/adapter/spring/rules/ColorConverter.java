@@ -14,15 +14,15 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.rules;
+package io.github.mikerasch.logback.adapter.spring.rules;
 
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.classic.spi.ILoggingEvent;
 import ch.qos.logback.core.pattern.CompositeConverter;
-import org.michael.logback.adapter.spring.ansi.AnsiColor;
-import org.michael.logback.adapter.spring.ansi.AnsiElement;
-import org.michael.logback.adapter.spring.ansi.AnsiOutput;
-import org.michael.logback.adapter.spring.ansi.AnsiStyle;
+import io.github.mikerasch.logback.adapter.spring.ansi.AnsiColor;
+import io.github.mikerasch.logback.adapter.spring.ansi.AnsiElement;
+import io.github.mikerasch.logback.adapter.spring.ansi.AnsiOutput;
+import io.github.mikerasch.logback.adapter.spring.ansi.AnsiStyle;
 
 import java.util.Arrays;
 import java.util.Collections;

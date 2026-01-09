@@ -14,16 +14,16 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring;
+package io.github.mikerasch.logback.adapter.spring;
 
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.classic.LoggerContext;
 import ch.qos.logback.classic.spi.TurboFilterList;
 import ch.qos.logback.classic.turbo.TurboFilter;
 import ch.qos.logback.core.spi.FilterReply;
-import org.michael.logback.adapter.spring.ansi.AnsiOutput;
-import org.michael.logback.adapter.spring.config.DefaultLogbackConfiguration;
-import org.michael.logback.adapter.spring.config.LogbackConfigurator;
+import io.github.mikerasch.logback.adapter.spring.ansi.AnsiOutput;
+import io.github.mikerasch.logback.adapter.spring.config.DefaultLogbackConfiguration;
+import io.github.mikerasch.logback.adapter.spring.config.LogbackConfigurator;
 import org.slf4j.ILoggerFactory;
 import org.slf4j.LoggerFactory;
 import org.slf4j.Marker;

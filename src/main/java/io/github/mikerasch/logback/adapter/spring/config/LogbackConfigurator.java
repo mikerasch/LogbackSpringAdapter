@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.config;
+package io.github.mikerasch.logback.adapter.spring.config;
 
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.classic.Logger;

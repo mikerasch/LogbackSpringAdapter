@@ -14,14 +14,21 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.ansi;
+package io.github.mikerasch.logback.adapter.spring;
 
-public interface AnsiElement {
+import ch.qos.logback.classic.Logger;
+import org.slf4j.LoggerFactory;
 
-  /**
-   * @return the ANSI escape code
-   */
-  @Override
-  String toString();
+public class Main {
 
+  public static void main(String[] args) {
+    LogbackLoggingSystem logbackLoggingSystem = new LogbackLoggingSystem();
+    logbackLoggingSystem.loadDefaults();
+
+    Logger logger = (Logger) LoggerFactory.getLogger(Main.class);
+
+    logger.info("FOOBAR");
+    logger.warn("FOOBAR");
+    logger.error("FOOBAR");
+  }
 }

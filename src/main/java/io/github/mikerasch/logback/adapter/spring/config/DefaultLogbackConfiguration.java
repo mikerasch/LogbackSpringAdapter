@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.config;
+package io.github.mikerasch.logback.adapter.spring.config;
 
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.classic.encoder.PatternLayoutEncoder;
@@ -26,13 +26,13 @@ import ch.qos.logback.core.OutputStreamAppender;
 import ch.qos.logback.core.encoder.Encoder;
 import ch.qos.logback.core.spi.ScanException;
 import ch.qos.logback.core.util.OptionHelper;
-import org.michael.logback.adapter.spring.ansi.AnsiColor;
-import org.michael.logback.adapter.spring.ansi.AnsiElement;
-import org.michael.logback.adapter.spring.ansi.AnsiStyle;
-import org.michael.logback.adapter.spring.rules.ColorConverter;
-import org.michael.logback.adapter.spring.rules.EnclosedInSquareBracketsConverter;
-import org.michael.logback.adapter.spring.rules.ExtendedWhitespaceThrowableProxyConverter;
-import org.michael.logback.adapter.spring.rules.WhitespaceThrowableProxyConverter;
+import io.github.mikerasch.logback.adapter.spring.ansi.AnsiColor;
+import io.github.mikerasch.logback.adapter.spring.ansi.AnsiElement;
+import io.github.mikerasch.logback.adapter.spring.ansi.AnsiStyle;
+import io.github.mikerasch.logback.adapter.spring.rules.ColorConverter;
+import io.github.mikerasch.logback.adapter.spring.rules.EnclosedInSquareBracketsConverter;
+import io.github.mikerasch.logback.adapter.spring.rules.ExtendedWhitespaceThrowableProxyConverter;
+import io.github.mikerasch.logback.adapter.spring.rules.WhitespaceThrowableProxyConverter;
 
 import java.io.Console;
 import java.nio.charset.Charset;

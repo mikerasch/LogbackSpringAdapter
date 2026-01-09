@@ -14,16 +14,14 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.rules;
+package io.github.mikerasch.logback.adapter.spring.ansi;
 
-import ch.qos.logback.classic.pattern.ThrowableProxyConverter;
-import ch.qos.logback.classic.spi.IThrowableProxy;
-import ch.qos.logback.core.CoreConstants;
+public interface AnsiElement {
 
-public class WhitespaceThrowableProxyConverter extends ThrowableProxyConverter {
-
+  /**
+   * @return the ANSI escape code
+   */
   @Override
-  protected String throwableProxyToString(IThrowableProxy tp) {
-    return CoreConstants.LINE_SEPARATOR + super.throwableProxyToString(tp) + CoreConstants.LINE_SEPARATOR;
-  }
+  String toString();
+
 }

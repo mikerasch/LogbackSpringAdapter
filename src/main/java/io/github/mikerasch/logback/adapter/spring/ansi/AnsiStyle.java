@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.ansi;
+package io.github.mikerasch.logback.adapter.spring.ansi;
 
 public enum AnsiStyle implements AnsiElement {
 
