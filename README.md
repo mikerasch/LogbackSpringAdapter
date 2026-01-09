@@ -3,6 +3,12 @@ Original code found via https://github.com/spring-projects/spring-boot
 
 To use:
 ```
+<dependency>
+    <groupId>io.github.mikerasch</groupId>
+    <artifactId>LogbackSpringAdapter</artifactId>
+    <version>1.0.0</version>
+</dependency>
+
 LogbackLoggingSystem logbackLoggingSystem = new LogbackLoggingSystem();
 logbackLoggingSystem.loadDefaults();
 ```
