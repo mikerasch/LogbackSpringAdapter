@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.rules;
+package io.github.mikerasch.logback.adapter.spring.rules;
 
 import ch.qos.logback.classic.pattern.ExtendedThrowableProxyConverter;
 import ch.qos.logback.classic.spi.IThrowableProxy;

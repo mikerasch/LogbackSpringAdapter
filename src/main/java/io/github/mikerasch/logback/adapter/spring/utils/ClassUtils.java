@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.utils;
+package io.github.mikerasch.logback.adapter.spring.utils;
 
 import java.lang.reflect.Method;
 import java.util.HashSet;

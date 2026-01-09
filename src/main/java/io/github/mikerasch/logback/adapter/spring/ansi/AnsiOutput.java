@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.ansi;
+package io.github.mikerasch.logback.adapter.spring.ansi;
 
-import org.michael.logback.adapter.spring.utils.ClassUtils;
+import io.github.mikerasch.logback.adapter.spring.utils.ClassUtils;
 
 import java.io.Console;
 import java.lang.reflect.Method;

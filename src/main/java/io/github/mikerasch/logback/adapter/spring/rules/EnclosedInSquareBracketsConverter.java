@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-package org.michael.logback.adapter.spring.rules;
+package io.github.mikerasch.logback.adapter.spring.rules;
 
 import ch.qos.logback.classic.spi.ILoggingEvent;
 import ch.qos.logback.core.pattern.CompositeConverter;
-import org.michael.logback.adapter.spring.utils.StringUtils;
+import io.github.mikerasch.logback.adapter.spring.utils.StringUtils;
 
 public class EnclosedInSquareBracketsConverter extends CompositeConverter<ILoggingEvent> {
 
